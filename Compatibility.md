@@ -1,4 +1,3 @@
-# Compatibility List
 
 | Game Title | Status |
 | :--- | :--- |
