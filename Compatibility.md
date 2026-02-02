@@ -1,15 +1,21 @@
-
-| Game Title | Status |
-| :--- | :--- |
-| **Mortal Kombat II** | 🟢 Playable |
-| **Earthworm Jim 2** | 🟢 Playable |
-| **Crash Bandicoot** | 🔴 Boots |
-| **Ridge Racer** | 🔴 Boots |
-| **Puzzle Bubble 2** | 🔴 Boots |
-
+| Game Title       | Status      | Region        |
+| ---------------- | ----------- | ------------- |
+| Mortal Kombat II | 🟢 Playable | Japan         |
+| Earthworm Jim 2  | 🟢 Playable | Europe        |
+| Crash Bandicoot  | 🟡 Boots    | USA           |
+| Ridge Racer      | 🟡 Boots    | USA           |
+| Puzzle Bubble 2  | 🟡 Boots    | Japan         |
+| Gradius Gaiden   | 🔴 Broken   | Japan         |
+| Kaitei Daisensou | 🔴 Broken   | Japan         |
+| Raiden Project   | 🔴 Broken   | Japan, USA    |
+| R-Type Delta     | 🔴 Broken   | Japan, USA    |
+| R-Types          | 🔴 Broken   | Europe, Japan |
+| Harmful Park     | 🟡 Boots    | Japan         |
+| Raiden DX        | 🟡 Boots    | Japan         |
+| Rapid Reload     | 🟡 Boots    | Europe        |
+| Zanac X Zanac    | 🟡 Boots    | Japan         |
 
 ### Status Key
-* 🟢 **Playable**: Works start to finish.
-* 🔴 **Boots**: Only reaches menus/intro.
-
-**Want to help?** Open an issue with your test results and a screenshot!
+- 🟢 **Playable**: Works start to finish
+- 🟡 **Boots**: Reaches intro or menus
+- 🔴 **Broken**: Does not reach intro
