@@ -2,8 +2,8 @@
 | ---------------- | ----------- | ------------- |
 | Mortal Kombat II | 🟢 Playable | Japan         |
 | Earthworm Jim 2  | 🟢 Playable | Europe        |
-| Crash Bandicoot  | 🟡 Boots    | USA           |
-| Ridge Racer      | 🟡 Boots    | USA           |
+| Crash Bandicoot  | 🟢 Playable | USA           |
+| Ridge Racer      | 🟢 Playable | USA           |
 | Puzzle Bubble 2  | 🟡 Boots    | Japan         |
 | Gradius Gaiden   | 🔴 Broken   | Japan         |
 | Kaitei Daisensou | 🔴 Broken   | Japan         |
