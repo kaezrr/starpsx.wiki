@@ -22,10 +22,11 @@
 | Final Fantasy VII                      | 🔴 Broken   | Broken due to unmapped read                    |
 | Gran Turismo 2                         | 🔴 Broken   |                                                |
 | Mega Man X4                            | 🔴 Broken   |                                                |
-| Metal Gear Solid                       | 🔴 Broken   |                                                |
+| Metal Gear Solid                       | 🟢 Playable | Minor graphical glitches                       |
 | Resident Evil                          | 🔴 Broken   |                                                |
 | Silent Hill                            | 🟡 Boots    | Gets stuck in intro level after first cutscene |
 | Spyro the Dragon                       | 🟢 Playable | Stutters when unlocking dragons and in menus   |
+| Valkyrie Profile                       | 🟢 Playable | Massive stutters during battles                |
 | Street Fighter Alpha 3                 | 🔴 Broken   |                                                |
 | Tekken                                 | 🟢 Playable | Audio issues                                   |
 | Tekken 3                               | 🟢 Playable | Very laggy due to current DMA implementation   |
