@@ -13,26 +13,17 @@ Spyro the Dragon | 🟢 Playable | Stutters when unlocking dragons and in menus
 Valkyrie Profile | 🟢 Playable | Massive stutters during battles
 Tekken | 🟢 Playable | Audio issues
 Tekken 3 | 🟢 Playable | Very laggy due to current DMA implementation
-Harmful Park | 🟡 Boots |  
-Raiden DX | 🟡 Boots |  
-Rapid Reload | 🟡 Boots |  
-Zanac X Zanac | 🟡 Boots |  
+Final Fantasy VII | 🟢 Playable | Some glitches in menu but works fine
+Mega Man X4 | 🟢 Playable | 
+Harmful Park | 🟡 Boots |   
 Castlevania: Symphony of the Night | 🟡 Boots | Gets stuck after intro
-Silent Hill | 🟡 Boots | Gets stuck in intro level after first cutscene
-Gradius Gaiden | 🔴 Broken |  
-Kaitei Daisensou | 🔴 Broken |  
-Raiden Project | 🔴 Broken |  
-R-Type Delta | 🔴 Broken |  
-R-Types | 🔴 Broken |  
+Silent Hill | 🟡 Boots | Gets stuck in intro level after first cutscene 
 CTR: Crash Team Racing | 🔴 Broken | Broken due to SPU IRQs
-Final Fantasy VII | 🔴 Broken | Broken due to unmapped read
-Gran Turismo 2 | 🔴 Broken |  
+Gran Turismo 2 | 🔴 Broken | Broken due to unmapped read
 Mega Man X4 | 🔴 Broken |  
 Resident Evil | 🔴 Broken |  
 Street Fighter Alpha 3 | 🔴 Broken |  
 WipEout | 🔴 Broken |  
-
-</body></html>
 
 ### Status Key
 
