@@ -1,37 +1,47 @@
-<html><head></head><body><h1>Game Compatibility</h1>
 
-Game Title | Status | Notes
--- | -- | --
-Mortal Kombat II | 🟢 |  
-Earthworm Jim 2 | 🟢 |  
-Crash Bandicoot | 🟢 |  
-Ridge Racer | 🟢 |  
-Puzzle Bubble 2 | 🟢 |  
-Crash Bandicoot 2: Cortex Strikes Back | 🟢 |  
-Dead or Alive | 🟢 |  
-Metal Gear Solid | 🟢 | Minor graphical glitches
-Spyro the Dragon | 🟢 | Stutters when unlocking dragons and in menus
-Valkyrie Profile | 🟢 | Massive stutters during battles
-Tekken | 🟢 | Audio issues
-Tekken 3 | 🟢 | Very laggy due to current DMA implementation
-Final Fantasy VII | 🟢 | Some glitches in menu but works fine
-Mega Man X4 | 🟢 |  
-Gran Turismo | 🟢 |  
-Mega Man 8 | 🟢 |  
-Resident Evil 3 - Nemesis | 🟢 |  
-Castlevania: Symphony of the Night | 🟡 | Gets stuck after intro
-Silent Hill | 🟡 | Gets stuck in intro level after first cutscene
-Resident Evil 2 | 🟡 |  
-CTR: Crash Team Racing | 🔴 | Broken due to SPU IRQs
-Gran Turismo 2 | 🔴 | Broken due to unmapped read
-Resident Evil | 🔴 |  
-Street Fighter Alpha 3 | 🔴 |  
-WipEout | 🔴 |  
+Below is a list of games that I test for compatibility, getting these games working is my primary goal and an indicator of how good my emulator core is. If you want to add to or update this list, feel free to make a PR.
+
+>[!IMPORTANT]
+> All games tested are NTSC region versions only, i.e, either USA or Japan, with the exception of Earthworm Jim 2. My emulator doesn't support PAL timings yet, so if you try to run any PAL region game, YMMV.
 
 
-<h2>Status Key</h2>
-<ul>
-<li><strong>🟢 Playable</strong>: Works start to finish</li>
-<li><strong>🟡 Boots</strong>: Reaches intro or menus</li>
-<li><strong>🔴 Broken</strong>: Does not reach intro</li>
-</ul></body></html>
+| Name                                    | Status | Notes                                                                |
+| --------------------------------------- | :----: | -------------------------------------------------------------------- |
+| Castlevania - Symphony of the Night     |   🔴   | Gets stuck at Konami logo                                            |
+| Crash Bandicoot                         |   🟢   |                                                                      |
+| Crash Bandicoot 2 - Cortex Strikes Back |   🟢   |                                                                      |
+| CTR - Crash Team Racing                 |   🔴   | Gets stuck after Sony screen, due to some CDROM issue                |
+| Dead or Alive                           |   🟢   |                                                                      |
+| Dino Crisis                             |   🔴   | Gets stuck after at the gore disclaimer screen                       |
+| Earthworm Jim 2                         |   🟢   |                                                                      |
+| Einhaender                              |   🔴   | Index out of bounds in renderer                                      |
+| Final Fantasy IX                        |   🔴   | Gets stuck after Sony screen                                         |
+| Final Fantasy VII                       |   🟢   | Minor UI glitches in the menus.                                      |
+| Gran Turismo                            |   🔴   | Unimplemented CDROM command 10h                                      |
+| Gran Turismo 2                          |   🔴   | Unimplemented CDROM command 10h                                      |
+| Klonoa - Door to Phantomile             |   🟢   | Random has heavy stutters, likely due to DMA                         |
+| Mega Man 8                              |   🟢   |                                                                      |
+| Mega Man X4                             |   🟢   | Random black screens at the start before getting to gameplay         |
+| Metal Gear Solid                        |   🟢   | Minor graphical bugs                                                 |
+| Mortal Kombat II                        |   🟢   |                                                                      |
+| Parasite Eve                            |   🟢   |                                                                      |
+| Puzzle Bobble 2                         |   🟢   |                                                                      |
+| Resident Evil                           |   🟢   |                                                                      |
+| Resident Evil 2                         |   🟡   | Gets stuck after starting a new game                                 |
+| Resident Evil 3 - Nemesis               |   🟢   |                                                                      |
+| Ridge Racer                             |   🟢   |                                                                      |
+| Silent Hill                             |   🟢   | Random snowflakes vertex explosions                                  |
+| Spyro the Dragon                        |   🟢   | Random heavy stutters in pause menu and while unlocking dragons      |
+| Street Fighter Alpha 3                  |   🟢   |                                                                      |
+| Tekken                                  |   🟡   | Some CDDA issues, first few seconds of audio track repeats endlessly |
+| Tekken 3                                |   🟡   | Laggy asf due to infinite Linked List DMA                            |
+| Tony Hawks Pro Skater 2                 |   🔴   | Unimplemented CDROM command 0Bh                                      |
+| Valkyrie Profile                        |   🟡   | Battles are extremely laggy due to DMA timing                        |
+| WipEout                                 |   🔴   | Gets stuck after the Sony logo                                       |
+| Xenogears                               |   🔴   | Unimplemented CDROM command 07h                                      |
+
+## Status Key
+
+- 🟢 - Works as far as I have tested, might have minor issues but nothing game breaking
+- 🟡 - Boots and might start but has major issues that affects game-play
+- 🔴 - Does not boot or work at all
